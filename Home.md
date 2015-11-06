@@ -76,7 +76,7 @@ $ npm install grunt-cordova-sectv
     - Install Tizen SDK 2.4 or higher
         : http://www.samsungdforum.com/TizenDevtools/SdkDownload
     - Set the path and environment variables in Windows
-        : 'C:\tizen-sdk\tools\ide\bin' to use tizen command
+        1. 'C:\tizen-sdk\tools\ide\bin' to use tizen command
 
     - Fill out your `filePath` and `profileName`
         1. Please refer `How to share Author Certificate`
