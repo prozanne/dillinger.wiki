@@ -74,11 +74,12 @@ $ npm install grunt-cordova-sectv
 # How to package the application by platforms
 * Preparing for packaging `sectv-tizen`
     - Install Tizen SDK 2.0 or higher
-        : http://www.samsungdforum.com/TizenDevtools/SdkDownload
+        http://www.samsungdforum.com/TizenDevtools/SdkDownload
     - Set the path and environment variables
-        1. 'C:\tizen-sdk\tools\ide\bin'
+        'C:\tizen-sdk\tools\ide\bin'
     - Fill out your `filePath` and `profileName`
         In the cordova project's root/Gruntfile.js:
+
            ```js
            'sectv-tizen': {
                filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
