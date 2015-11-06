@@ -79,17 +79,20 @@ $ npm install grunt-cordova-sectv
         1. 'C:\tizen-sdk\tools\ide\bin' to use tizen command
 
     - Fill out your `filePath` and `profileName`
-        1. Please refer `How to share Author Certificate`
-           http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html
-        2. In the cordova project's root/Gruntfile.js:
-        ```js
-        'sectv-tizen': {
-            filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
-            profileName: 'myprofile',
-            build: 'platforms/sectv-tizen/www',
-            dest: 'platforms/sectv-tizen/build'
-        }
-        ```
+        1. `filePath`
+           - Please refer `How to share Author Certificate`
+             http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html
+           - Replace filePath to `profiles.xml` in your workspace
+        2. `profileName`
+           - In the cordova project's root/Gruntfile.js:
+           ```js
+           'sectv-tizen': {
+               filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
+               profileName: 'myprofile',
+               build: 'platforms/sectv-tizen/www',
+               dest: 'platforms/sectv-tizen/build'
+           }
+           ```
 
 * In the cordova project's root:
 
