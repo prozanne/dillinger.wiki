@@ -96,7 +96,7 @@ $ npm install grunt-cordova-sectv
                - Window > Preferences > Tizen SDK > Security Profiles
                - profileName : Activated Profiles name
 * If you couldn't find `profiles.xml`, please refer `How to share Author Certificate` 
-* http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html
+'http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html'
  
 * In the cordova project's root:
 
